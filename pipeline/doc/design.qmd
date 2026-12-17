@@ -146,7 +146,7 @@ If after all that the result is "a medium effect at NAME, no crossover", the hon
 
 ## Trial budget
 
-36 critical (6 per condition per participant) + 72 fillers = **108 trials**, filler ratio 2.0 : 1. Maze trials of this length run ~6–8 s including the probe, so ~15 minutes plus instructions and 8 practice trials. Within the 96–120 envelope and short enough for Prolific attention.
+36 critical (6 per condition per participant) + 72 fillers = **108 trials**, filler ratio 2.0 : 1, plus 6 practice trials. *Revised 2026-12-16:* A-maze runs at about 0.8–1 s per word, so with ~17-word items the session is about **35 minutes**, not the ~15 first estimated. The 35-minute session was accepted as is (no cut to fillers or probes); consent text and Prolific time are set to 35 minutes.
 
 # Materials
 

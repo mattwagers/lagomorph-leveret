@@ -25,7 +25,7 @@ check); the Farm ignores it.
 | `chunk_includes/instructions{1,2,3}.html` | Task, mistakes and speed, probes and setup. Each page has comprehension checks. |
 | `chunk_includes/practice.csv` | 6 practice sentences with hand-written distractors and probes (3 Yes, 3 No). |
 | `chunk_includes/critical.csv`, `fillers.csv` | Full materials, from `pipeline/materials/export_ibex.py`. |
-| `pipeline/` | Design doc, material generators, distractor pipeline, GPT-2 surprisal check, power and analysis scripts. Not read by the Farm. |
+| `pipeline/` | Design doc, material generators, distractor pipeline, GPT-2 surprisal check, power and analysis scripts, and a shakedown harness (`pipeline/test/`). Not read by the Farm. |
 | `chunk_includes/welcome.html`, `demographic-survey.html`, `debrief.html` | Consent and survey from CRIMP; consent duration set to 35 min. Debrief rewritten for Maze. |
 
 ## Trial
@@ -86,7 +86,7 @@ expectation-only account predicts no conative effect. Details: `pipeline/README.
 ## Before launch
 
 1. Norming (plausibility, instrument check, acceptability, verb bias): `pipeline/materials/out/norming_*.csv`. Swap failing items, rebuild, re-export.
-2. Decide session length (below), then pilot (n ≈ 20): error rate by word position, especially NAME in `where_at`; real timing.
+2. Pilot: first one person per list (A–F) for a shakedown, then n ≈ 20: error rate by word position, especially NAME in `where_at`; real timing.
 3. Set `completionHtml`; bump `build` for each deployed version.
 
 ## Deploying
@@ -96,13 +96,12 @@ syncing, check that `Maze.js` is in **Modules**. A `Maze.css` in Aesthetics is h
 
 Recruitment: desktop only, physical keyboard (Prolific device filter).
 
-## Duration (check before setting the Prolific time)
+## Duration
 
-A-maze typically runs at about 0.8–1 s per word. With items of about 17 words and 108 trials, the
-main block alone is roughly 27–32 min. Add probes, ready screens, instructions and practice, and
-the session is about **35 min**, not the ~15 min in the design doc. The consent page now says
-35 min. Options if that's too long: shorter fillers, fewer fillers (72 → 54 gives 1.5:1), or
-probes on a subset of trials.
+**Decided (2026-12-16): 35 minutes, as designed** (108 trials + 6 practice, probes on every trial).
+A-maze runs at about 0.8–1 s per word; with ~17-word items the main block is roughly 27–32 min,
+and probes, ready screens, instructions and practice bring it to about 35. The consent page says
+35 min; set the same on Prolific. Check real timing in the pilot.
 
 ## Output
 
@@ -134,7 +133,9 @@ accuracy below 80% suggests random pressing.
 
 ## Tested
 
-Run end to end in headless Chrome against PennController 2.0, using `constint`'s
+Full materials (build `leveret_v1-pass4`, 2026-12-16): one simulated session per list with `pipeline/test/`; all six completed cleanly and the results matched the design (see `pipeline/test/README.md`).
+
+Demo build: Run end to end in headless Chrome against PennController 2.0, using `constint`'s
 `ibex/tools/serve_local.py`. The run covered all 6 lists, practice feedback, redo after errors,
 breaks, and results submission. Maze lines, probe variables and list assignment were all logged
 correctly.

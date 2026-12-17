@@ -1,0 +1,73 @@
+filler_id,family,sentence,n_words,distractors,probe_q,probe_a
+F01,F1,The manager visited the office where the intern had finished the report before the meeting.,15,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the intern finish a report?,Yes
+F02,F1,The pilot avoided the valley where the fog had settled overnight.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Had the fog settled in a valley?,Yes
+F03,F1,The dentist remembered the clinic where the patient had been treated as a child.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the patient treated as an adult?,No
+F04,F1,The librarian locked the room where the students had been studying all evening.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Were the students studying?,Yes
+F05,F1,The mechanic marked the stretch where the brakes had squealed on the highway.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the brakes squeal on a dirt road?,No
+F06,F1,The gardener covered the bed where the frost had killed the tomatoes.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the frost kill the tomatoes?,Yes
+F07,F1,The detective returned to the corner where the witness had noticed a blue van.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the witness notice a red truck?,No
+F08,F1,The conductor reserved the hall where the orchestra had rehearsed last spring.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the orchestra rehearse last spring?,Yes
+F09,F1,The tailor cleared the counter where the customer had tried on the jacket.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the customer try on a jacket?,Yes
+F10,F1,The ranger closed the trail where the hikers had run out of water.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the hikers run out of food?,No
+F11,F1,The professor recalled the summer when the lab had ordered new microscopes.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the lab order microscopes?,Yes
+F12,F1,The baker cleaned the oven where the pies had burned that morning.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the pies burn?,Yes
+F13,F1,The coach remembered the game when the goalie had injured her knee.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the goalie injure her elbow?,No
+F14,F1,The realtor showed the basement where the pipe had leaked during the winter.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the pipe leak in the attic?,No
+F15,F1,The waiter cleared the table where the couple had lingered over coffee.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the couple linger over coffee?,Yes
+F16,F1,The sailor watched the cove where the tide had turned before midnight.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the tide turn before midnight?,Yes
+F17,F1,The nurse checked the ward where the child had slept since breakfast.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Had the child been awake since breakfast?,No
+F18,F1,The editor missed the week when the columnist had worked from home.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the columnist work from home?,Yes
+F19,F2,The manager praised the report that the intern had finished before the meeting.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the intern finish a report?,Yes
+F20,F2,The pilot requested the runway that the tower had cleared for landing.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the tower clear a runway?,Yes
+F21,F2,The dentist repaired the tooth that the patient had chipped on the popcorn.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the patient chip a tooth on candy?,No
+F22,F2,The librarian ordered the novel that the students had chosen for the summer.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the students choose a novel?,Yes
+F23,F2,The mechanic inspected the tire that the driver had replaced last spring.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the driver replace a tire?,Yes
+F24,F2,The gardener watered the seeds that the neighbor had planted along the fence.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the neighbor plant seeds along a wall?,No
+F25,F2,The detective photographed the window that the burglar had forced open that night.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the burglar force a door?,No
+F26,F2,The conductor admired the sonata that the pianist had performed at the gala.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the sonata performed at a gala?,Yes
+F27,F2,The tailor measured the fabric that the bride had picked for the lining.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the bride pick a fabric?,Yes
+F28,F2,The ranger mapped the trail that the scouts had taken to the summit.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the scouts take a trail to a lake?,No
+F29,F2,The professor defended the article that the committee had rejected without review.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the committee reject an article?,Yes
+F30,F2,The baker boxed the cake that the customer had ordered for the wedding.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the cake for a birthday?,No
+F31,F2,The coach repeated the drill that the team had skipped during practice.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the team skip a drill?,Yes
+F32,F2,The realtor relisted the house that the couple had toured on Sunday.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the couple tour a house on Sunday?,Yes
+F33,F2,The waiter recommended the wine that the critic had praised in the review.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the critic praise a dessert?,No
+F34,F2,The sailor untangled the rope that the deckhand had coiled on the bow.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the deckhand coil a rope?,Yes
+F35,F2,The nurse identified the pill that the child had swallowed by accident.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the child swallow a coin?,No
+F36,F2,The editor approved the headline that the columnist had rewritten overnight.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the columnist rewrite a headline?,Yes
+F37,F3,The manager found the drawer that the intern had left the signed contract in.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was there a signed contract?,Yes
+F38,F3,The pilot circled the ridge that the fog was finally lifting from.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the fog lifting?,Yes
+F39,F3,The dentist called the office that the patient had canceled twice from.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the patient cancel once?,No
+F40,F3,The librarian lowered the shelf that the toddler had pulled the books from.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the toddler pull books from a shelf?,Yes
+F41,F3,The mechanic phoned the garage that the truck had been towed to after the crash.,15,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the truck towed after a crash?,Yes
+F42,F3,The gardener replaced the pot that the fern had been growing in all winter.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Had the fern been growing in a pot?,Yes
+F43,F3,The detective searched the alley that the suspect had slipped into after the robbery.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the suspect slip into a shop?,No
+F44,F3,The conductor rearranged the row that the violas had been seated in during the recording.,15,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Were the cellos rearranged?,No
+F45,F3,The tailor emptied the drawer that the buttons had been stored in since June.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Were the buttons stored in a jar?,No
+F46,F3,The ranger repaired the cabin that the campers had stayed in over the weekend.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the campers stay in a cabin?,Yes
+F47,F3,The professor contacted the agency that the grant had been submitted to in March.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the grant submitted in March?,Yes
+F48,F3,The baker wiped the shelf that the yeast had been sitting on all week.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Had the yeast been in the freezer?,No
+F49,F4,The old dog snapped lazily at the flies that hovered over the porch.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the dog snap at flies?,Yes
+F50,F4,The toddler grabbed eagerly at the balloons drifting above the stroller.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the toddler grabbing at balloons?,Yes
+F51,F4,The goalie kicked furiously at the turf after the second goal.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the goalie kick at the ball?,No
+F52,F4,The sparrow pecked busily at the crumbs beneath the picnic table.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Were the crumbs under a bench?,No
+F53,F4,The cook chopped steadily at the onions while the broth simmered.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the cook chopping onions?,Yes
+F54,F4,The climber clutched desperately at the rope as the ledge gave way.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the ledge give way?,Yes
+F55,F4,The kitten swiped playfully at the yarn dangling from the chair.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the yarn dangling from a lamp?,No
+F56,F4,The boxer punched wildly at the air after the bell rang.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the boxer punch at the air?,Yes
+F57,F4,The patient tugged weakly at the blanket during the long night.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the patient tug at a pillow?,No
+F58,F4,The farmer hacked angrily at the frozen ground before giving up.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the ground frozen?,Yes
+F59,F4,The guard glared silently at the tourists from behind the gate.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the guard glare at the tourists?,Yes
+F60,F4,The puppy nibbled happily at the corner of the sofa cushion.,11,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the puppy nibbling at a shoe?,No
+F61,F5,The violin that the student borrowed from the school needed new strings.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the violin need new strings?,Yes
+F62,F5,The ladder that the painter leaned against the wall slid onto the lawn.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the ladder slide onto the lawn?,Yes
+F63,F5,The recipe that the chef scribbled on a napkin called for saffron.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the recipe call for cinnamon?,No
+F64,F5,The reporter who the senator had avoided for months finally got an interview.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the reporter get an interview?,Yes
+F65,F5,The bridge that the engineers inspected last fall will close for repairs.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the bridge inspected last spring?,No
+F66,F5,The puppy that the family adopted from the shelter chewed every slipper.,12,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the puppy chew the slippers?,Yes
+F67,F5,The mural that the students painted on the gym wall won a state award.,14,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the mural painted on the library wall?,No
+F68,F5,The lawyer who the jury trusted most spoke for less than ten minutes.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the lawyer speak for over an hour?,No
+F69,F5,The canoe that the campers dragged onto the beach had a cracked hull.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the canoe have a cracked hull?,Yes
+F70,F5,The telescope that the club bought with the grant arrived without a lens.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Did the telescope arrive without a lens?,Yes
+F71,F5,The sweater that the grandmother knitted for the twins was far too large.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Was the sweater too small?,No
+F72,F5,The cellist who the conductor praised at the gala had never studied abroad.,13,x-x AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE AMAZE,Had the cellist studied abroad?,No

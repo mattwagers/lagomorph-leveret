@@ -1,6 +1,6 @@
 # lagomorph-leveret: A-maze on PCIbex
 
-First experiment in the **lagomorph** series (Conative x AFS). Logged as `experiment = lagomorph-leveret`, `build = leveret_v0-demo` (bump `build` in `CFG` for each new version).
+First experiment in the **lagomorph** series (Conative x AFS). Logged as `experiment = lagomorph-leveret`, `build = leveret_v1-pass4` (bump `build` in `CFG` for each new version).
 
 **On the PCIbex Farm:** open the project → Git Sync → `https://github.com/mattwagers/lagomorph-leveret`, branch `main`.
 
@@ -9,9 +9,11 @@ same layout and helpers as the CRIMP build (`mattwagers/constint-crimp`): consen
 instructions with comprehension checks, practice, main block with breaks, debrief, Prolific IDs
 from the URL, and `SetCounter` for the Latin square.
 
-**Status: demo materials.** `critical.csv` holds item 1 in all six conditions and `fillers.csv`
-holds two example fillers. Both use the final column format, so the full 36 + 72 can be dropped in.
-`practice.csv` is finished.
+**Status: full materials (pass 4).** `critical.csv` holds all 36 items × 6 conditions (216 rows,
+Groups A–F, 6 items per condition per list) and `fillers.csv` all 72 fillers. `practice.csv` is
+finished. The materials are not yet normed and the session hasn't been piloted (see *Before launch*).
+`pipeline/` holds everything that built them (design doc, generators, distractor repair, surprisal
+check); the Farm ignores it.
 
 ## Files
 
@@ -22,7 +24,8 @@ holds two example fillers. Both use the final column format, so the full 36 + 72
 | (styling) | The Maze styling is injected from `main.js` (`MAZE_CSS`), so it doesn't depend on the Farm's Aesthetics folder. Words are large (3vw, 30–56 px) and centered on screen. The `e`/`i` labels sit under each word, and the "Words so far" counter is hidden. |
 | `chunk_includes/instructions{1,2,3}.html` | Task, mistakes and speed, probes and setup. Each page has comprehension checks. |
 | `chunk_includes/practice.csv` | 6 practice sentences with hand-written distractors and probes (3 Yes, 3 No). |
-| `chunk_includes/critical.csv`, `fillers.csv` | Demo rows in the final format. |
+| `chunk_includes/critical.csv`, `fillers.csv` | Full materials, from `pipeline/materials/export_ibex.py`. |
+| `pipeline/` | Design doc, material generators, distractor pipeline, GPT-2 surprisal check, power and analysis scripts. Not read by the Farm. |
 | `chunk_includes/welcome.html`, `demographic-survey.html`, `debrief.html` | Consent and survey from CRIMP; consent duration set to 35 min. Debrief rewritten for Maze. |
 
 ## Trial
@@ -59,21 +62,32 @@ relative) and *outside its…* both rule a candidate out. The design adds some c
 
 - **One distractor per word across conditions.** If the correct word is the same (`Mark`, `from`,
   `before`), use the same distractor in every condition, so the region contrast isn't partly a
-  distractor contrast. The demo item does this. The only distractors that differ are at the
-  relativizer (*kind*/*their*) and the P (*we*/*taught*).
-- **The NAME distractor must fail after *at*, after *beside*, and after *poking*.** *Seem* does;
-  *hers* fails because *poking at hers* is fine.
-- **Capitalize the distractor for proper names** (*Mark*/*Seem*). Otherwise case gives the answer away.
-- **Give the last word and its distractor the same punctuation** (*down.*/*sure.*).
+  distractor contrast. The pipeline enforces this for every shared left context.
+- **The NAME distractor must fail after *at*, after *beside*, and after *poking*.** The pipeline
+  uses a capitalized finite past form (*Began*, *Rode*), drawn per item.
+- **Capitalize the distractor for proper names** (*Mark*/*Began*). Otherwise case gives the answer away.
+  Past forms that read as names or nouns when capitalized (*Ran, Sang, Ate, Fell, Woke, Spoke*) are excluded.
+- **Give the last word and its distractor the same punctuation** (*down.*/*rode.*).
 - **Check the where-conditions separately at `from`.** For where_at, if the colloquial *where … at*
   parse is live, the parser may expect a P object at NAME. The distractor at `from` must be bad
   under that parse too (*ours* is).
 
-Suggested route for the full set: generate candidates with Boyce's `maze_automate` (it runs a
-language model, so it has to run locally), then hand-vet the P, NAME, FROM and REVEAL positions.
-To check them, score prefix + distractor with the `constint` `metrics/surprisal.py` pipeline
-(same GPT-2 setup as the surprisal covariate). Any distractor whose surprisal falls inside the
-range of correct words at that position gets flagged.
+**How the full set was made (slot-based).** GPT-2 A-maze candidates turned out to be grammatical
+in context at the recurring function-word slots (*photographed and*, *the renal*, *was midrange*),
+so most were replaced by `pipeline/materials/repair_distractors.py`, which chooses a pool from the
+left context (closed-class after a determiner, subordinators at the relativizer, non-participle
+past forms after *was*, past verbs after a verb or preposition). Critical-region distractors are
+drawn per item from category pools (count noun at P, past verb at NAME, adjective at FROM, past
+verb at REVEAL), so the 36 items have 36 different critical sequences. Every word and distractor
+was scored with GPT-2 (`pipeline/materials/out/surprisal/`): median margin about 10 bits on
+critical items, and the design's conative contrast is about 0 bits in surprisal, so an
+expectation-only account predicts no conative effect. Details: `pipeline/README.md`.
+
+## Before launch
+
+1. Norming (plausibility, instrument check, acceptability, verb bias): `pipeline/materials/out/norming_*.csv`. Swap failing items, rebuild, re-export.
+2. Decide session length (below), then pilot (n ≈ 20): error rate by word position, especially NAME in `where_at`; real timing.
+3. Set `completionHtml`; bump `build` for each deployed version.
 
 ## Deploying
 

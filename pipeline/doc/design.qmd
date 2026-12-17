@@ -1,0 +1,247 @@
+---
+title: "What does the parser link a filler to? A conative Maze experiment"
+subtitle: "Conative × AFS — core design, v2 (relative clauses, *where* baseline)"
+author: "Drafted with Claude for Matt Wagers"
+date: 2026-11-11
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    embed-resources: true
+    theme: cosmo
+execute:
+  echo: false
+---
+
+```{python}
+#| include: false
+import pandas as pd, os
+root = os.path.join(os.path.dirname(os.path.abspath("design.qmd")) if os.path.exists("design.qmd") else ".", "..")
+items = pd.read_csv(os.path.join(root, "materials/out/items_long.csv"))
+frames = pd.read_csv(os.path.join(root, "materials/out/items_frames.csv"))
+power = pd.read_csv(os.path.join(root, "analysis/power_results.csv"))
+```
+
+::: {.callout-note title="One-paragraph version"}
+Omaki et al. (2015) showed that English readers posit an object gap before they know the verb is transitive. That result tells us the parser commits to *something* early, but not to *what*: a syntactic position (the complement of V), or a thematic relation (the theme of the upcoming verb)? Omaki et al. could not separate the two because their critical manipulation swapped verbs (*wrote* vs. *chatted*), which changes position and role at once. The English conative (*poke Mark* ~ *poke at Mark*) holds the verb constant while demoting the internal argument to an oblique — Chung's (2025) "INT demotion without voice morphology". This experiment uses that property to ask whether an oblique that *takes the theme role* disrupts a filler already sitting in the object gap, when a thematically inert PP in the same spot does not. Six conditions (relative clauses; a *where*-relative baseline that keeps the head noun in context but owes no object gap), 36 items, 72 fillers, A-maze on PCIbex, N ≈ 140 on Prolific.
+:::
+
+# The question and why the conative
+
+## Omaki et al. 2015 as polestar
+
+Omaki et al. report a *transitivity mismatch effect*: with the filler–subject–verb sequence *the city that the author chatted…*, reading slows at the intransitive verb relative to an island baseline. Their inference is that readers build a VP with an object slot and put the filler in it before the verb arrives ("hyper-active gap filling"). They are careful about what that slot is: the prediction may be "an object gap", or more abstractly "an argument gap somewhere inside the complement domain of an upcoming VP" (their §General Discussion, on *persuade/remind*).
+
+The verb-identity design cannot adjudicate between those readings, nor between the two we care about:
+
+- **Position linking (H~pos~).** The filler is attached to a structural position — the first NP complement slot of V. Thematic interpretation follows from the position.
+- **Role linking (H~role~).** The filler is attached to a thematic relation — the internal argument (theme/patient) of the predicted verb. The structural position is whatever realizes that role.
+
+An intransitive verb removes the position *and* the role. A verb that keeps both but changes the position's realization is what we need.
+
+## What the conative supplies
+
+The conative alternation realizes the same verb's internal argument either as a direct object or as the object of *at*: *the arborist poked Mark* / *poked at Mark*. Chung (2025) decomposes antipassive into (a) demotion of the internal argument — as an oblique, as an implicit argument, or as NP-not-DP — and (b) voice morphology, and argues these vary independently; English object deletion is her example of demotion without morphology. The conative is the oblique-realization member of the same family: the *at*-NP is still the verb's INT, but it is not in the object position. That is exactly the dissociation we want. A Chamorro-style morphologically marked antipassive (*man-*) would make the demotion visible on the verb itself, which would be cleaner; the English conative hides it until the preposition, so our critical region is downstream of the verb rather than at it.
+
+## Reanalysis, in two senses
+
+The synopsis flags that "reanalysis" is doing double duty. Keep them apart:
+
+1. **Gap revision**: the parser moves the filler from a DO gap to a P-object gap (or to the *from*-gap at the end of our sentences). This is what we measure.
+2. **V+P complex-predicate formation** (*poke-at* as a pseudo-passive-style unit putting the *at*-NP in an object-like position). We block this in the critical items by separating V and P with an adverb (*poked cautiously at Mark*), and we reserve V–P adjacency for a follow-up (@sec-followups).
+
+# Alternative construals (beyond position vs. role)
+
+The two-way framing is a useful start but the field offers at least five other ways to construe the target of filler–gap linking, and the design should be read against all of them.
+
+| Construal | What the filler is linked to | Prediction at the conative *at*-NP |
+|---|---|---|
+| Position linking | NP complement slot of V | No conflict; PP is an adjunct; any cost = implausibility of *poke the stump at Mark* |
+| Role linking | Theme/INT of V | Conflict: the *at*-NP claims the role the filler holds |
+| **Argument linking** (Omaki et al.'s abstract gap) | "An internal argument of V", realization unspecified | Conflict, like role linking — the *at*-NP is an argument; but so would a non-theme argument be. Separable from role linking only with a frame where the oblique is an argument but not the theme (directional *glare at*: follow-up) |
+| **Frame/construction linking** | A subcategorization frame (V NP) as a unit | Conflict at the conative because *V at NP* is a different frame; but predicts equal conflict for any frame change, including adjunct PPs that signal object deletion (*poke beside Mark* ⇒ *poke* used intransitively). Our *beside* control speaks to this |
+| **Expectation-based / surprisal** | Nothing categorical; costs track conditional probabilities | *at* after *the stump that the arborist was poking cautiously* may simply be lower-probability than *beside*. We measure LM surprisal word-by-word and include it as a covariate; the *where*-baseline, lexically identical from the relativizer on, removes most of it by construction |
+| **Lazy association** (McElree-style content-addressable retrieval; "good-enough") | The filler is retrieved at the verb and loosely associated; roles assigned late | No early effect at the *at*-NP in either case; everything lands at the forced *from*-gap |
+| **Event-semantic / aspectual** | The conative encodes attempted, non-culminating contact | A cost at *at* itself in wh-conditions if the filler was interpreted as a completed-contact theme. Checked at the P region |
+
+The design does not separate all seven; it is built to separate H~pos~ from H~role~ (and from lazy association) with one robust signature, and to collect the covariates that let the others be assessed post hoc.
+
+# Design
+
+## Factors and conditions
+
+A 2 × 3 design: **Relativizer** (*that*: a DP filler that can take the object gap, vs. *where*: an adjunct relativizer that cannot) × **Continuation** after the verb (conative *at* NAME; locative P NAME; bare NAME as filled direct object). Object relative clauses with a progressive verb, the head noun in matrix-object position.
+
+| Cond | Relativizer | Continuation | String (item 1) |
+|---|---|---|---|
+| that_at | that | conative | The ranger photographed the stump that the arborist was poking cautiously **at Mark from** before climbing down. |
+| that_loc | that | adjunct PP | …the stump that the arborist was poking cautiously **beside Mark from** before climbing down. |
+| that_do | that | filled DO | …the stump that the arborist was cautiously poking **Mark from** before climbing down. |
+| where_at | where | conative | …the stump where the arborist was poking cautiously **at Mark from** before climbing down. |
+| where_loc | where | adjunct PP | …the stump where the arborist was poking cautiously **beside Mark from** before climbing down. |
+| where_do | where | filled DO | …the stump where the arborist was cautiously poking **Mark from** before climbing down. |
+
+All six are grammatical and all six end identically (*from* + tail), so every region is lexically matched across the design. In the *that*-conditions the true gap is the object of stranded *from* (the stump is the vantage point), so every *that*-sentence is a two-step garden path for a positional parser: DO gap → … → *from*-gap. In the *where*-conditions the relativizer resolves as the object of *from* too (*the stump where … from*), but it never held the object slot or the theme.
+
+**Why a *where* baseline rather than *whether* (v1) or pied-piping.** A *whether* baseline removes the head noun from the context, so the baseline and the critical conditions differ in an argument, in memory load, and — after *from* — in lexical content. Pied-piping (*the stump from which…*) keeps the noun but announces the gap site and the preposition, and is stylistically marked. *Where* keeps the head noun, the subject, and the entire string from the relativizer on, while owing a dependency that cannot be discharged in the object slot: hyper-active object-gap creation has nothing to act on, but a filler is still pending through the critical region. Two residual asymmetries are noted in @sec-open: colloquial *where … at* could posit a P-object gap after *at* (a conservative bias), and *where* presupposes the head is a location, which is the intended final reading anyway.
+
+## What changed relative to the synopsis, and why
+
+The synopsis's specimen crossed extraction with a **Rescue** factor (*at Mark* blocked vs. *at the roots* available). I replaced Rescue with the **adjunct-PP control** (*beside Mark*) for three reasons:
+
+1. In the rescue-available cell both hypotheses predict no cost (positional parse plausible; conative reading avoidable), so the cell doesn't discriminate — it only shows the effect is tied to a forced conative reading. The blocked cell is where the hypotheses diverge, and it is confounded with implausibility of the positional parse. Spending one third of the trials on a cell with convergent predictions is expensive at this N.
+2. *beside Mark* holds the NP constant and changes only the P. It is the control that absorbs "any PP after the verb" cost, which the rescue design lacked.
+3. It makes the **time-course dissociation** possible (next section). Under H~pos~, the *beside* and *at* conditions should look identical through the *at*-NP and then pay the same deferred reanalysis at *from*; under H~role~, *at* pays early and *beside* pays late.
+
+v2 (this document) additionally replaced the v1 *whether* baseline with the *where*-relative baseline, which makes the FROM and REVEAL regions fully crossed and so turns the time-course test into a proper interaction.
+
+The filled-DO condition (*cautiously poked Mark*) is retained as the positive control that calibrates the size and shape of a bona fide filled-gap effect (Stowe 1986). The name-vs-definite issue in the synopsis disappears because all three continuations use the same name.
+
+## Predictions by region
+
+Critical regions (word positions are in `items_long.csv`): **P** (*at* / *beside* / verb), **NAME** (the animate), **FROM**, **REVEAL** (first word of the tail after *from*, identical across all six conditions).
+
+![](fig/predictions.png){width=95%}
+
+**NAME region, full 2 × 3.** Interaction contrast *I~at~* = (that_at − where_at) − (that_loc − where_loc); positive-control contrast *I~do~* = (that_do − where_do) − (that_loc − where_loc).
+
+- H~pos~: *I~do~* > 0 (filled gap); *I~at~* ≈ 0, or small and proportional to the item-level implausibility of the positional parse (norming probe P1 − P2).
+- H~role~: *I~do~* > 0 and *I~at~* > 0, with *I~at~* a sizeable fraction of *I~do~* and not explained by P1 − P2.
+- Lazy association: neither, or only *I~do~*.
+
+**FROM and REVEAL regions, full 2 × 3** (new in v2: the *where* baseline ends in the same *from* + tail, so the same interaction contrasts apply here). The *where* conditions pay a small, constant cost at *from* (*where … from* is a stock pattern) regardless of continuation.
+
+- H~pos~: the DO gap survives *at Mark* and *beside Mark* alike, so the forced revision to the *from*-gap lands at REVEAL for both: *I~at~* ≈ 0 at REVEAL, with that_at ≈ that_loc > that_do (the DO condition already knows its gap is unfilled and is actively seeking).
+- H~role~: by REVEAL the filler in that_at has already been dislodged from the theme role and is seeking a home; predicted that_at ≈ that_do < that_loc, i.e. *I~at~* < 0 at REVEAL. The sign flip of *I~at~* between NAME and REVEAL is the signature.
+
+**Interpretive probes** ("Did the arborist poke the stump?", correct answer *No*). A lingering positional parse yields *Yes*. H~pos~ predicts more *Yes* errors in that_at and that_loc than in the *where* baselines; H~role~ predicts fewer in that_at than in that_loc.
+
+## The plausibility problem, stated plainly
+
+At NAME, H~pos~ permits a cost in that_at that is semantic: *the arborist poked the stump at Mark* is odd. Behaviorally that can masquerade as role conflict. Three handles:
+
+1. **The REVEAL crossover** does not depend on plausibility: implausibility does not make the DO gap go away, so a positional parser still owes the *from* reanalysis in that_at.
+2. **Norming covariate**: item-level P1 (DO + *at*) minus P2 (DO + *beside*) plausibility. If *I~at~* at NAME is driven by implausibility, it should vanish as P1 → P2 across items; H~role~ predicts it survives.
+3. **Scale against the DO control**: an implausibility bump is typically smaller and later than a filled-gap effect in Maze; a conative effect of the same magnitude and timing as *I~do~* is hard to attribute to plausibility alone.
+
+If after all that the result is "a medium effect at NAME, no crossover", the honest conclusion is a graded position-plus-role account; the design still constrains it.
+
+# Method: Maze
+
+## Which Maze
+
+**A-maze** (Boyce, Futrell & Levy 2020) with hand-vetted distractors at the four critical positions. Reasons:
+
+- *L-maze* (nonword distractors) turns the task toward lexical decision; syntactic effects are attenuated and the filled-gap/role conflict is a syntactic–semantic integration effect.
+- *G-maze* (hand-written distractors) is the gold standard for localization but doesn't scale to 216 strings × 15 words plus 72 fillers without becoming the whole project.
+- *Interpolated maze* (nonword distractors on non-critical words) lowers attrition but lets readers process non-critical words shallowly; we need the pre-critical material (filler, adverb) fully processed so the DO gap is actually posited.
+- A-maze gives Maze's incremental, low-spillover decision times across the sentence, and the critical positions get G-maze-quality distractors by hand (`distractors` column; everything marked `AMAZE` is generated).
+
+**Error handling.** Run the Maze in *continue-after-error* mode (error flash, trial continues) rather than abort-on-error. Abort-on-error would selectively discard the downstream FROM/REVEAL regions in exactly the condition expected to produce errors at NAME, biasing the time-course test. Analyze decision times on correct selections, exclude the word after an error, and model error rates as a secondary DV.
+
+**Distractor pipeline.** The project-specific GPT-2 generator supplies A-maze distractors for positions marked `AMAZE`; slot-aware repairs are applied afterward. The four critical distractors are drawn per item from category pools: P (bare count noun after an adverb), NAME (finite past verb after P or the verb), FROM (bare adjective after a name), and REVEAL (finite past verb after *from*). Each item uses the same draws across all six conditions. The current exports incorporate the supplied pass3 repairs; see `materials/AMAZE.md` for provenance and residual review. Reject any distractor that is a plausible continuation of the *that*-string in particular.
+
+**Platform.** PCIbex with the Maze controller loaded via `newController("Maze", {s: sentence, a: distractors})`; items from `items_long.csv` via `chunk_includes`, list assignment by the `lists.csv` group column. Trial = fixation → Maze sentence → yes/no probe on every trial (critical and filler). Probe type for critical items alternates between the interpretive probe and the name probe by list so that each item gets the interpretive probe in three of six lists and the yes/no answer base rate is balanced.
+
+## Trial budget
+
+36 critical (6 per condition per participant) + 72 fillers = **108 trials**, filler ratio 2.0 : 1. Maze trials of this length run ~6–8 s including the probe, so ~15 minutes plus instructions and 8 practice trials. Within the 96–120 envelope and short enough for Prolific attention.
+
+# Materials
+
+## Frames and constraints
+
+Each of the 36 frames is a tuple ⟨matrix, agent, filler, verb, adverb, name, locative P, tail⟩ (`items_frames.csv`). Constraints each frame must satisfy, with the norming probe that checks it:
+
+| Constraint | Why | Check |
+|---|---|---|
+| *V the FILLER* plausible | The hyper-active DO gap must be *kept* at the verb — otherwise there is nothing for the *at*-NP to conflict with | P5 ≥ 4.5 |
+| *V the FILLER at NAME* implausible | The positional parse must not be rescuable as directional/instrumental (*poke the stick at Mark*) | P1 ≤ 3.0; instrument check ≤ 2.5 |
+| *V the FILLER beside NAME* plausible | The adjunct control must be a true baseline | P2 ≥ 4.5 |
+| *V at NAME*, *V NAME* plausible | Conative and DO with animate target | P3, P4 ≥ 5.0 |
+| *V (at) NAME from the FILLER* plausible | The intended final interpretation: FILLER is a vantage (stump, ledge, raft, counter…); also makes the *where*-relative natural | P6, P7 ≥ 5.0 |
+| *V beside NAME from the FILLER* acceptable | Object-deletion reading for the loc condition | P8 ≥ 4.0 |
+| Adverb natural both post-verbally and pre-verbally | *was poking cautiously at* / *was cautiously poking Mark* | acceptability |
+| Matrix clause takes the head noun as object | *The ranger photographed the stump that…*; avoids a dangling matrix VP after the long dependency | — |
+| NAME is one word, unambiguous | Localizes the effect to a single Maze decision | — |
+
+Animal agents (bear, cat, puppy, rooster, goat…) are used where the verb wants them (*claw, swipe, peck, butt, paw*); the *at*-object is always a human name so the conative is a genuine attempted-contact reading rather than locative *at*.
+
+## Verb inventory
+
+```{python}
+#| output: asis
+vc = frames.verb_base.value_counts().reset_index()
+vc.columns = ["verb", "n"]
+print(", ".join(f"{v} ({n})" for v, n in zip(vc.verb, vc.n)))
+```
+
+23 verbs over 36 items; *poke* and *kick* appear three times, nine verbs twice. All take an animate DO in the same sense as the conative (*poke Mark* / *poke at Mark*), so the DO control and the conative cell share lexical semantics. `strike, lash, shoot, cut, chop, knock, snap, spit, throw-class` were excluded for sense shifts, projectile objects, or an unavailable DO/conative pairing; the grasping verbs (*clutch, snatch, tug, pull, push, yank*) were dropped because they resist the object-deletion reading the *beside* control needs (*?clutched desperately beside Kate*). *grab* is kept twice and is the item most at risk on P8. Verb is a random effect in all models; conative bias per verb (@sec-norming) is a planned moderator.
+
+## Fillers
+
+72 fillers in five families, so that the critical structures are not predictable: 18 *where/when*-relatives with no DP gap (surface-match the baseline, and show that *where* usually ends without a stranded preposition); 18 object relatives with an **early** direct-object gap (keeps DO gaps live and reinforces the hyper-active commitment); 12 relatives with a P-object or late gap (so late gaps and stranded prepositions are not unique to critical items); 12 declaratives with conative or intransitive V + PP (so *V at NP* is seen without a filler); 12 further relatives and long dependencies with matrix-subject heads. Every filler has a yes/no probe; 42/72 answers are *Yes*, which with the critical-item probes gives an overall base rate near 50%.
+
+## Files
+
+| File | Contents |
+|---|---|
+| `materials/out/items_frames.csv` | 36 lexical frames (matrix clause, agent, head noun, verb forms, adverb, name, locative P, tail) |
+| `materials/out/items_long.csv` | 216 strings with condition codes, word positions of the four regions, distractor template, both probes |
+| `materials/out/fillers.csv` | 72 fillers with probes |
+| `materials/out/lists.csv` | 6-list Latin square, with probe-type assignment |
+| `materials/out/norming_*.csv` | the norming battery (next section) |
+| `materials/build_materials.py` | regenerates everything; edit the `FRAMES` table, rerun. `build_materials_v1_whether.py` is the v1 (embedded-question) generator, kept for the record |
+
+# Norming {#sec-norming}
+
+Decide the materials with these metrics, in this order (each kills items before the next spends participants on them):
+
+1. **Declarative plausibility, 7-point** (`norming_plausibility.csv`; 8 probes × 36 items = 288 sentences; 4 lists of 72, n ≈ 24 per list, Prolific). Criteria in the table above. P1 and P2 also feed the analysis as the item-level covariate P1 − P2. Replace any item failing P1, P2, or P5; author ~6 spares before launching.
+2. **Instrument/directional rescue check, 7-point** (`norming_instrument.csv`; 36 questions, one list, n ≈ 24): "How easily could someone poke something with a stump?" ≤ 2.5. Items that fail have a live *aim-the-filler* reading and must be swapped.
+3. **Verb conative bias** (`norming_verbs.csv`). Two estimates: (a) corpus — COCA counts of *V + NP* vs. *V + at + NP* in the contact sense, bias = at/(at+NP); (b) elicited — a completion task with the critical preamble truncated after the adverb (*The arborist poked cautiously ___*), n ≈ 40, scoring the rate of *at*-continuations. Pickering & Traxler (2003) found subcategorization frequency doesn't gate gap positing; here it may gate how readily the conative reading is *entertained* at *at*, so it is a planned moderator rather than a selection criterion.
+4. **Full-sentence acceptability, 7-point** (`norming_acceptability.csv`; 216 strings in a 6-list Latin square, n ≈ 30). Required so that the stranded-*from* relatives are not themselves degraded, and that *where … from* is accepted: mean ≥ 4 and no condition more than 1 point below its Relativizer mean. This also gives an offline sanity check on that_at vs. that_loc (an offline penalty for that_at would itself be informative).
+5. **LM surprisal** per word for all 216 strings and 72 fillers (GPT-2-large or a current open model via `minicons`), stored alongside the items. Used (a) as a covariate at every region and (b) to sanity-check A-maze distractors.
+6. **Maze pilot** (n ≈ 20, one list each): error rate by word position, overall accuracy, probe accuracy, trial duration. Target: critical-position error rates < 15% in baseline conditions; otherwise revise distractors.
+
+# Power
+
+Simulation (`analysis/power_sim.py`, mirrored in `power_sim.R` with `lme4`; unchanged from v1, since the design's cell structure and trial counts are the same): log-normal decision times with grand mean 800 ms, subject SD 0.22, item SD 0.06, by-subject slope SD 0.06 on the interaction, residual SD 0.32, 15% trial loss; 36 items, Latin square; relativizer main effect 0.05 log units; DO filled-gap effect 0.15 (~130 ms). Power for the NAME-region interaction *I~at~* by effect size and N:
+
+```{python}
+#| output: asis
+tab = power.pivot(index="N", columns="effect_ms_approx", values="power_at_interaction")
+tab.columns = [f"~{c} ms" for c in tab.columns]
+print(tab.round(2).to_markdown())
+```
+
+The DO positive control is at ceiling at every N. A conative effect half the size of a filled-gap effect (~65 ms) is detected with power ≈ .85 at N = 140 and ≈ .9 at N = 160; a one-third-sized effect (~33 ms) is underpowered at any feasible N and would need Experiment 2 to pool. **Recommendation: N = 144 after exclusions (24 per list), recruiting ~165 on Prolific.**
+
+# Analysis plan
+
+Preregistered models in `analysis/analysis_template.R`.
+
+- **Exclusions.** Participants with Maze accuracy < 80% or probe accuracy < 75% on fillers; decision times on incorrect selections and on the word after an error; RTs < 150 ms or > 5000 ms; log transform.
+- **Primary (NAME).** Bayesian LMM (`brms`): `logrt ~ F * (C_at + C_do) + (1 + F*(C_at+C_do) | subj) + (1 + F*(C_at+C_do) | item) + (1 | verb)`; Relativizer (F: *that* = +.5, *where* = −.5) sum-coded, Continuation with *loc* as the reference level. Report posterior P(*I~at~* > 0), the 95% CrI, and the ratio *I~at~*/*I~do~*. Decision rule: H~role~ supported if P(*I~at~* > 0) > .95 **and** the P1 − P2 moderator does not reduce *I~at~* toward zero.
+- **Time course (FROM, REVEAL).** The same 2 × 3 model at REVEAL, plus a region × F × Continuation model over NAME and REVEAL. H~role~ predicts *I~at~* > 0 at NAME and < 0 at REVEAL (a region × F × C_at interaction); H~pos~ predicts *I~at~* ≈ 0 at both.
+- **Errors.** Logistic mixed model on Maze selection accuracy at NAME and REVEAL with the same fixed effects.
+- **Probes.** Logistic mixed model on *Yes* responses to the interpretive probe.
+- **Moderators.** Item plausibility difference (P1 − P2), verb conative bias, LM surprisal at the region.
+
+# Follow-ups {#sec-followups}
+
+1. **Adjacency** (the synopsis's optional manipulation): *was cautiously poking at Mark* vs. *was poking cautiously at Mark*. An effect that appears only under adjacency implicates V+P complex-predicate formation rather than role conflict.
+2. **Directional positive control**: *the stump that the ranger was glaring cautiously at Mark from*. Here the *at*-NP is an argument but not a theme-competitor of a DO gap (there is no DO gap to keep). Separates argument linking from role linking.
+3. **Tier 1 × Tier 2 verbs** (instrument frame available vs. not), returning to the Rescue logic once the core effect is established.
+4. **Pied-piping baseline** (*the beehive at which the naturalist was poking*) for the relocation version of the question — cost of moving a gap from DO to P-object when the role is preserved vs. not.
+5. **ERP**: N400 vs. P600 at NAME is the cleanest way to split implausibility from role conflict if the behavioral pattern is "medium effect, no crossover".
+
+# Open issues {#sec-open}
+
+- Whether 6 observations per cell per participant is enough for the time-course contrast; the simulation says yes for medium effects, but Maze error attrition at REVEAL could be condition-dependent even in continue-after-error mode. Check in the pilot.
+- **Colloquial *where … at*.** *the stump where the arborist was poking at ___* is a possible nonstandard parse that would posit a P-object gap after *at* and produce a small filled-gap bump at NAME in where_at. That shrinks *I~at~*, so it is a conservative bias, but pilot error rates at NAME in where_at should be checked, and the acceptability norming of where_at vs. where_loc gives an offline read on it.
+- ***Where* presupposes a location.** The head noun is read as a place from the relativizer on, which is the intended final interpretation; it should not interact with the Continuation factor, but it means the *where* and *that* conditions differ in the head noun's role from word 5, not only at the critical region.
+- `beside` vs. `behind/below/above` varies across items for naturalness; if the pilot shows P-specific effects, standardize on *beside*.
+- Items with animal agents and violent verbs (*stabbed, hacked, slashed*) are a minority; consider replacing if norming or reviewers object.
+- The v1 *whether* design is preserved in `build_materials_v1_whether.py` should a non-RC replication be wanted; its REVEAL region was not comparable across baselines, which is the main reason v2 moved to *where*.

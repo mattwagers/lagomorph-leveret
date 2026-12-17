@@ -1,0 +1,7 @@
+{
+  "status": "PENDING_HUMAN_REVIEW",
+  "choices": 4284,
+  "generated_threshold_fallbacks": 886,
+  "generated_matching_fallbacks": 397,
+  "heuristic_flags": 3
+}

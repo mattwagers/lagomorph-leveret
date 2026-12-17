@@ -17,7 +17,7 @@ DebugOff();   // comment out while piloting to get the PCIbex debugger panel
 
 const CFG = {
     name: "lagomorph-leveret",
-    build: "leveret_v0-demo",
+    build: "leveret_v1-pass4",
     criticalFile: "critical.csv",    // Latin square via the Group column (logged as "list")
     fillerFile: "fillers.csv",       // every participant sees all rows
     practiceFile: "practice.csv",    // run in file order

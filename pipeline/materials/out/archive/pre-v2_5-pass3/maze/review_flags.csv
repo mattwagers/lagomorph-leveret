@@ -1,0 +1,4 @@
+item,condition,flag,word,distractor
+23,where_at,relativizer-position distractor may continue the NP (verb/prep?),where,need
+23,where_loc,relativizer-position distractor may continue the NP (verb/prep?),where,need
+23,where_do,relativizer-position distractor may continue the NP (verb/prep?),where,need

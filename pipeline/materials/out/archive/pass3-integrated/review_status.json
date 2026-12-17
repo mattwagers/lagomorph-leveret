@@ -1,0 +1,9 @@
+{
+  "status": "PENDING_HUMAN_REVIEW",
+  "choices": 4284,
+  "generated_threshold_fallbacks": 8,
+  "generated_matching_fallbacks": 61,
+  "slot_repaired_choices": 3016,
+  "residual_review_entries": 180,
+  "heuristic_flags": 96
+}

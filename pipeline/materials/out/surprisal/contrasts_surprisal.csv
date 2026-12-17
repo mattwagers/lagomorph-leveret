@@ -1,0 +1,13 @@
+region,contrast,mean,sem,n
+P / V,I_at = (that−where)_at − (that−where)_loc,0.4594444444444443,0.1584490626901028,36
+P / V,I_do = (that−where)_do − (that−where)_loc,0.4359166666666663,0.2521956672179204,36
+P / V,that_at − that_loc (simple),-7.942333333333333,0.3738815214255608,36
+NAME,I_at = (that−where)_at − (that−where)_loc,0.15863888888888836,0.15286810453904873,36
+NAME,I_do = (that−where)_do − (that−where)_loc,2.443916666666666,0.2622992758645125,36
+NAME,that_at − that_loc (simple),0.4442777777777773,0.1975938901243206,36
+from,I_at = (that−where)_at − (that−where)_loc,-0.07611111111111099,0.036466113380014785,36
+from,I_do = (that−where)_do − (that−where)_loc,-0.16936111111111085,0.048306563239669816,36
+from,that_at − that_loc (simple),-0.42597222222222214,0.12572985329546907,36
+REVEAL,I_at = (that−where)_at − (that−where)_loc,0.1387777777777778,0.07452038296972273,36
+REVEAL,I_do = (that−where)_do − (that−where)_loc,-2.719499999999999,0.3173765539294404,36
+REVEAL,that_at − that_loc (simple),-0.3564166666666666,0.11424558881415102,36

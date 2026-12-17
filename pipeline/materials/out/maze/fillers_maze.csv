@@ -1,0 +1,73 @@
+filler_id,family,sentence,distractors,probe_q,probe_a
+F01,F1,The manager visited the office where the intern had finished the report before the meeting.,x-x yet cinnamon shook because whereas whether or him and rode although always swam nor,Did the intern finish a report?,Yes
+F02,F1,The pilot avoided the valley where the fog had settled overnight.,x-x than lantern came or whether nevertheless and him although wrote,Had the fog settled in a valley?,Yes
+F03,F1,The dentist remembered the clinic where the patient had been treated as a child.,x-x whether pasture fought although nevertheless yet and new unless flew forgot grew whereas,Was the patient treated as an adult?,No
+F04,F1,The librarian locked the room where the students had been studying all evening.,x-x nor cinnamon kept or because also whereas new although arose became highest,Were the students studying?,Yes
+F05,F1,The mechanic marked the stretch where the brakes had squealed on the highway.,x-x because laughter grew unless nevertheless or whether our also wrote thought yet,Did the brakes squeal on a dirt road?,No
+F06,F1,The gardener covered the bed where the frost had killed the tomatoes.,x-x nor shower broke although albeit than or our yet held nevertheless,Did the frost kill the tomatoes?,Yes
+F07,F1,The detective returned to the corner where the witness had noticed a blue van.,x-x also cinnamon broke shook whereas unless because and new yet drank or than,Did the witness notice a red truck?,No
+F08,F1,The conductor reserved the hall where the orchestra had rehearsed last spring.,x-x also preschool spoke and unless or yet our nor wore senior,Did the orchestra rehearse last spring?,Yes
+F09,F1,The tailor cleared the counter where the customer had tried on the jacket.,x-x or engine wrote also whether nor unless our whereas taught sat nevertheless,Did the customer try on a jacket?,Yes
+F10,F1,The ranger closed the trail where the hikers had run out of water.,x-x or coral ate nevertheless because and yet new also see sought became,Did the hikers run out of food?,No
+F11,F1,The professor recalled the summer when the lab had ordered new microscopes.,x-x whether gravel woke nevertheless unless nor also him yet rode whereas,Did the lab order microscopes?,Yes
+F12,F1,The baker cleaned the oven where the pies had burned that morning.,x-x unless cinnamon thought nor lest although than her also whether whereas,Did the pies burn?,Yes
+F13,F1,The coach remembered the game when the goalie had injured her knee.,x-x whereas marble fell yet whether than also own nevertheless froze because,Did the goalie injure her elbow?,No
+F14,F1,The realtor showed the basement where the pipe had leaked during the winter.,x-x also pasture brought nor unless and because how yet drove wrote than,Did the pipe leak in the attic?,No
+F15,F1,The waiter cleared the table where the couple had lingered over coffee.,x-x unless inflammation met because lest or although new whereas wrote drank,Did the couple linger over coffee?,Yes
+F16,F1,The sailor watched the cove where the tide had turned before midnight.,x-x whether preschool took and although yet than see unless ran threw,Did the tide turn before midnight?,Yes
+F17,F1,The nurse checked the ward where the child had slept since breakfast.,x-x also puberty drove unless nevertheless whether because new and taught bought,Had the child been awake since breakfast?,No
+F18,F1,The editor missed the week when the columnist had worked from home.,x-x unless resistor came nor whether also or see whereas taught brought,Did the columnist work from home?,Yes
+F19,F2,The manager praised the report that the intern had finished before the meeting.,x-x also laughter came because although or yet old nevertheless thought ran and,Did the intern finish a report?,Yes
+F20,F2,The pilot requested the runway that the tower had cleared for landing.,x-x also harbor chose yet whereas unless whether how nor sought knew,Did the tower clear a runway?,Yes
+F21,F2,The dentist repaired the tooth that the patient had chipped on the popcorn.,x-x and preschool fought than whereas nor or new although thought met whether,Did the patient chip a tooth on candy?,No
+F22,F2,The librarian ordered the novel that the students had chosen for the summer.,x-x unless preschool fell nor whether and also old or sought woke whereas,Did the students choose a novel?,Yes
+F23,F2,The mechanic inspected the tire that the driver had replaced last spring.,x-x nor puberty thought than nevertheless whereas whether how yet swam secret,Did the driver replace a tire?,Yes
+F24,F2,The gardener watered the seeds that the neighbor had planted along the fence.,x-x than engine held unless whether nor although its because gave stood whereas,Did the neighbor plant seeds along a wall?,No
+F25,F2,The detective photographed the window that the burglar had forced open that night.,x-x because retirement bought yet whereas whether also new unless froze lest than,Did the burglar force a door?,No
+F26,F2,The conductor admired the sonata that the pianist had performed at the gala.,x-x and velvet kept because unless whereas although get nevertheless sank fell also,Was the sonata performed at a gala?,Yes
+F27,F2,The tailor measured the fabric that the bride had picked for the lining.,x-x whether preschool came unless although than nevertheless new yet knew swam or,Did the bride pick a fabric?,Yes
+F28,F2,The ranger mapped the trail that the scouts had taken to the summit.,x-x whereas cinnamon rode nor because although unless him also fell chose than,Did the scouts take a trail to a lake?,No
+F29,F2,The professor defended the article that the committee had rejected without review.,x-x also laughter wrote whereas whether although unless our nor fought broke,Did the committee reject an article?,Yes
+F30,F2,The baker boxed the cake that the customer had ordered for the wedding.,x-x because marble became than albeit and whereas new also wore began nor,Was the cake for a birthday?,No
+F31,F2,The coach repeated the drill that the team had skipped during practice.,x-x unless cinnamon drove whether nevertheless than nor old and fell sank,Did the team skip a drill?,Yes
+F32,F2,The realtor relisted the house that the couple had toured on Sunday.,x-x whether resistor rode and because whereas than new or wore wrote,Did the couple tour a house on Sunday?,Yes
+F33,F2,The waiter recommended the wine that the critic had praised in the review.,x-x also puberty rang yet because whether nor new nevertheless shook fought than,Did the critic praise a dessert?,No
+F34,F2,The sailor untangled the rope that the deckhand had coiled on the bow.,x-x and velvet forgot whether because although nor new or ate rang also,Did the deckhand coil a rope?,Yes
+F35,F2,The nurse identified the pill that the child had swallowed by accident.,x-x whereas shower sought also whether nor unless new because caught threw,Did the child swallow a coin?,No
+F36,F2,The editor approved the headline that the columnist had rewritten overnight.,x-x nevertheless laughter sank than whereas also and new or bought,Did the columnist rewrite a headline?,Yes
+F37,F3,The manager found the drawer that the intern had left the signed contract in.,x-x because pasture spoke and lest yet nor old or ran also unless want,Was there a signed contract?,Yes
+F38,F3,The pilot circled the ridge that the fog was finally lifting from.,x-x whereas conquest brought and albeit than nevertheless what wrote martial shook,Was the fog lifting?,Yes
+F39,F3,The dentist called the office that the patient had canceled twice from.,x-x than gravel woke nor lest and although new nevertheless threw john,Did the patient cancel once?,No
+F40,F3,The librarian lowered the shelf that the toddler had pulled the books from.,x-x nevertheless lantern flew or because also and new whereas thought yet your,Did the toddler pull books from a shelf?,Yes
+F41,F3,The mechanic phoned the garage that the truck had been towed to after the crash.,x-x also coral ran although because nevertheless unless new nor froze knew shook ate yet,Was the truck towed after a crash?,Yes
+F42,F3,The gardener replaced the pot that the fern had been growing in all winter.,x-x or laughter shook than lest and unless new whether grew wrote wore highly,Had the fern been growing in a pot?,Yes
+F43,F3,The detective searched the alley that the suspect had slipped into after the robbery.,x-x unless stadium rang although because nor or new than met froze forgot nevertheless,Did the suspect slip into a shop?,No
+F44,F3,The conductor rearranged the row that the violas had been seated in during the recording.,x-x nevertheless coral forgot or lest although nor new than drove threw began became whether,Were the cellos rearranged?,No
+F45,F3,The tailor emptied the drawer that the buttons had been stored in since June.,x-x although cinnamon became because lest also whether new nor took drank wore sought,Were the buttons stored in a jar?,No
+F46,F3,The ranger repaired the cabin that the campers had stayed in over the weekend.,x-x or stadium ran nor whereas nevertheless than new whether fell swam stood also,Did the campers stay in a cabin?,Yes
+F47,F3,The professor contacted the agency that the grant had been submitted to in March.,x-x nevertheless resistor fell whether albeit also although new yet spoke drove kept became,Was the grant submitted in March?,Yes
+F48,F3,The baker wiped the shelf that the yeast had been sitting on all week.,x-x or retirement chose nor although whereas unless how nevertheless forgot caught knew mean,Had the yeast been in the freezer?,No
+F49,F4,The old dog snapped lazily at the flies that hovered over the porch.,x-x whereas nor eclipse came get began and lest than woke drank although,Did the dog snap at flies?,Yes
+F50,F4,The toddler grabbed eagerly at the balloons drifting above the stroller.,x-x because lantern wrote get fell although doctoral chose shook than,Was the toddler grabbing at balloons?,Yes
+F51,F4,The goalie kicked furiously at the turf after the second goal.,x-x also resistor brought new drank than think woke nevertheless whether,Did the goalie kick at the ball?,No
+F52,F4,The sparrow pecked busily at the crumbs beneath the picnic table.,x-x unless piety knew see gave nevertheless upgrade shook whereas and,Were the crumbs under a bench?,No
+F53,F4,The cook chopped steadily at the onions while the broth simmered.,x-x because piety rang do chose whether great held nevertheless acquaint,Was the cook chopping onions?,Yes
+F54,F4,The climber clutched desperately at the rope as the ledge gave way.,x-x or justice sat get rode and us shook nor town forgot,Did the ledge give way?,Yes
+F55,F4,The kitten swiped playfully at the yarn dangling from the chair.,x-x nevertheless sat drank get began whether sporadic met thought because,Was the yarn dangling from a lamp?,No
+F56,F4,The boxer punched wildly at the air after the bell rang.,x-x also justice began get took whether think threw whereas verb,Did the boxer punch at the air?,Yes
+F57,F4,The patient tugged weakly at the blanket during the long night.,x-x although coral knew get shook nor always drank whether and,Did the patient tug at a pillow?,No
+F58,F4,The farmer hacked angrily at the frozen ground before giving up.,x-x whether laughter taught new came yet although always kept flew,Was the ground frozen?,Yes
+F59,F4,The guard glared silently at the tourists from behind the gate.,x-x and preschool caught brought gave although know came chose also,Did the guard glare at the tourists?,Yes
+F60,F4,The puppy nibbled happily at the corner of the sofa cushion.,x-x whereas retirement froze get held unless new spoke nevertheless because,Was the puppy nibbling at a shoe?,No
+F61,F5,The violin that the student borrowed from the school needed new strings.,x-x nor nevertheless or and immunity came forgot also chance began whether,Did the violin need new strings?,Yes
+F62,F5,The ladder that the painter leaned against the wall slid onto the lawn.,x-x yet whereas although or untrue kept caught than lore copy sang also,Did the ladder slide onto the lawn?,Yes
+F63,F5,The recipe that the chef scribbled on a napkin called for saffron.,x-x than albeit and or embattled wrote broke although public taught ate,Did the recipe call for cinnamon?,No
+F64,F5,The reporter who the senator had avoided for months finally got an interview.,x-x than whereas although or him yet took kept society day met and,Did the reporter get an interview?,Yes
+F65,F5,The bridge that the engineers inspected last fall will close for repairs.,x-x whereas albeit because although influenza flew blue your comes get knew,Was the bridge inspected last spring?,No
+F66,F5,The puppy that the family adopted from the shelter chewed every slipper.,x-x and because yet also musical forgot shook although ascend froze amplify,Did the puppy chew the slippers?,Yes
+F67,F5,The mural that the students painted on the gym wall won a state award.,x-x although whereas unless nor outcome woke sang because nevertheless sex took yet than,Was the mural painted on the library wall?,No
+F68,F5,The lawyer who the jury trusted most spoke for less than ten minutes.,x-x because albeit whereas and tourist took drunk chose sank make grew unless,Did the lawyer speak for over an hour?,No
+F69,F5,The canoe that the campers dragged onto the beach had a cracked hull.,x-x although lest nevertheless yet interim taught came unless old brought also whereas,Did the canoe have a cracked hull?,Yes
+F70,F5,The telescope that the club bought with the grant arrived without a lens.,x-x nevertheless unless and because anyway came ate than improve held swam although,Did the telescope arrive without a lens?,Yes
+F71,F5,The sweater that the grandmother knitted for the twins was far too large.,x-x whether because nevertheless yet amplify chose became or lot blew day known,Was the sweater too small?,No
+F72,F5,The cellist who the conductor praised at the gala had never studied abroad.,x-x nor unless whether than mansion taught drove because new or highway shook,Had the cellist studied abroad?,No

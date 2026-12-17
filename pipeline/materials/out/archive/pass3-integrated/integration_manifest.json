@@ -1,0 +1,20 @@
+{
+  "canonical_project": "conative-maze-v2",
+  "merged_from": "conative-maze-v2_5",
+  "repairs_from": "amaze-pass3-repaired",
+  "prior_outputs": "archive/pre-v2_5-pass3",
+  "status": "PASS3_INTEGRATED_PENDING_RESIDUAL_REVIEW",
+  "preserved": [
+    "generate_amaze.py",
+    "postprocess_amaze.py (strict validation)",
+    "verify_amaze.py",
+    "review_amaze.py",
+    "out/amaze (raw generation and audit)"
+  ],
+  "repair_sha256": {
+    "fillers_maze.csv": "dcaac7aeff5d89ea12673d2b316466f6c95ad575226a9434bafe4cf453fab04f",
+    "repair_log.csv": "fe39587b01de2b9363fbba4e86da17cccd6b3ac2d9e7a12b0cee3cfe6850c3ca",
+    "residual_generated_for_review.csv": "465d480d6b2ca7edd36fe90eac1e2c98f817063f6f80d445d06aa7a6ec144307",
+    "items_maze.csv": "f30d4fdc3f5b61aca9bd39b69e82096f62e196739e9f52b26f862975394b5b61"
+  }
+}

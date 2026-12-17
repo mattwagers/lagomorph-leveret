@@ -1,0 +1,73 @@
+filler_id,family,sentence,distractors,probe_q,probe_a
+F01,F1,The manager visited the office where the intern had finished the report before the meeting.,x-x justice contain and become think to gladly him majority of either always in provide,Did the intern finish a report?,Yes
+F02,F1,The pilot avoided the valley where the fog had settled overnight.,x-x thats rainbow and picked think to gif him singles nightmare,Had the fog settled in a valley?,Yes
+F03,F1,The dentist remembered the clinic where the patient had been treated as a child.,x-x fulfill elementary and solely think to neither new than promise us get among,Was the patient treated as an adult?,No
+F04,F1,The librarian locked the room where the students had been studying all evening.,x-x redundant avenue we else think and although new than designer get highest,Were the students studying?,Yes
+F05,F1,The mechanic marked the stretch where the brakes had squealed on the highway.,x-x hesitate behalf and privacy maybe to blamed our reinvest get of studied,Did the brakes squeal on a dirt road?,No
+F06,F1,The gardener covered the bed where the frost had killed the tomatoes.,x-x coincide twitter and sir think to drank our record of conclude,Did the frost kill the tomatoes?,Yes
+F07,F1,The detective returned to the corner where the witness had noticed a blue van.,x-x converted separate do we paying these and survive new stadium get upon ben,Did the witness notice a red truck?,No
+F08,F1,The conductor reserved the hall where the orchestra had rehearsed last spring.,x-x disturbed tropical and whom think to precision our reimburse love senior,Did the orchestra rehearse last spring?,Yes
+F09,F1,The tailor cleared the counter where the customer had tried on the jacket.,x-x invade transit and suppose never to directed our press did of versus,Did the customer try on a jacket?,Yes
+F10,F1,The ranger closed the trail where the hikers had run out of water.,x-x rented senate and angel think to renown new yes see me based,Did the hikers run out of food?,No
+F11,F1,The professor recalled the summer when the lab had ordered new microscopes.,x-x literally acoustic and across know to tho him victory see pandemonium,Did the lab order microscopes?,Yes
+F12,F1,The baker cleaned the oven where the pies had burned that morning.,x-x brush mercury and ruth world to clad her domain know million,Did the pies burn?,Yes
+F13,F1,The coach remembered the game when the goalie had injured her knee.,x-x train elementary and does want to revise own suspect get boom,Did the goalie injure her elbow?,No
+F14,F1,The realtor showed the basement where the pipe had leaked during the winter.,x-x crochet flight and situated point to vary how pledge school are nation,Did the pipe leak in the attic?,No
+F15,F1,The waiter cleared the table where the couple had lingered over coffee.,x-x invade transit are below think and happen new succinct make murder,Did the couple linger over coffee?,Yes
+F16,F1,The sailor watched the cove where the tide had turned before midnight.,x-x melted massive and alas money to spam see french school literary,Did the tide turn before midnight?,Yes
+F17,F1,The nurse checked the ward where the child had slept since breakfast.,x-x marry protein and phil those to among new verse thing recommend,Had the child been awake since breakfast?,No
+F18,F1,The editor missed the week when the columnist had worked from home.,x-x orange mental and seen want to willingly see church know used,Did the columnist work from home?,Yes
+F19,F2,The manager praised the report that the intern had finished before the meeting.,x-x justice mercury and myself your to gladly old favorite always of exactly,Did the intern finish a report?,Yes
+F20,F2,The pilot requested the runway that the tower had cleared for landing.,x-x thats prominent and topped love to reply how tourist why nowhere,Did the tower clear a runway?,Yes
+F21,F2,The dentist repaired the tooth that the patient had chipped on the popcorn.,x-x fulfill conquest have merit been and neither new tabloid do to obliged,Did the patient chip a tooth on candy?,No
+F22,F2,The librarian ordered the novel that the students had chosen for the summer.,x-x redundant nuclear and admit know to although old medium got of across,Did the students choose a novel?,Yes
+F23,F2,The mechanic inspected the tire that the driver had replaced last spring.,x-x hesitate pulmonary and warn been to easier how interior life secret,Did the driver replace a tire?,Yes
+F24,F2,The gardener watered the seeds that the neighbor had planted along the fence.,x-x coincide inhibit and hoped know to nowadays its enhance needs of stole,Did the neighbor plant seeds along a wall?,No
+F25,F2,The detective photographed the window that the burglar had forced open that night.,x-x converted inflammatory and senate know to inflict new mental less good doing,Did the burglar force a door?,No
+F26,F2,The conductor admired the sonata that the pianist had performed at the gala.,x-x disturbed boulder and sprang want to concede get transport go of alas,Was the sonata performed at a gala?,Yes
+F27,F2,The tailor measured the fabric that the bride had picked for the lining.,x-x invade guardian and tragic know to grief new valley get are verify,Did the bride pick a fabric?,Yes
+F28,F2,The ranger mapped the trail that the scouts had taken to the summit.,x-x rented extant and refer know of reckon him watch do in equity,Did the scouts take a trail to a lake?,No
+F29,F2,The professor defended the article that the committee had rejected without review.,x-x literally donation and perhaps your to certainly our commerce company cannot,Did the committee reject an article?,Yes
+F30,F2,The baker boxed the cake that the customer had ordered for the wedding.,x-x brush lofty and peak want to laughing new forever see of realize,Was the cake for a birthday?,No
+F31,F2,The coach repeated the drill that the team had skipped during practice.,x-x train peaceful and jeans want to give old extinct always daughter,Did the team skip a drill?,Yes
+F32,F2,The realtor relisted the house that the couple had toured on Sunday.,x-x crochet acquaint and again good to happen new cohort can effort,Did the couple tour a house on Sunday?,Yes
+F33,F2,The waiter recommended the wine that the critic had praised in the review.,x-x invade improvement and onto want to punish new voltage get are cannot,Did the critic praise a dessert?,No
+F34,F2,The sailor untangled the rope that the deckhand had coiled on the bow.,x-x melted undergrad and spam know to preclude new obsess do of las,Did the deckhand coil a rope?,Yes
+F35,F2,The nurse identified the pill that the child had swallowed by accident.,x-x marry incredible and cope know to among new viewpoint get governor,Did the child swallow a coin?,No
+F36,F2,The editor approved the headline that the columnist had rewritten overnight.,x-x orange aircraft and likewise been to willingly new wasteland nightmare,Did the columnist rewrite a headline?,Yes
+F37,F3,The manager found the drawer that the intern had left the signed contract in.,x-x justice house and modify know to gladly old city of assume designed want,Was there a signed contract?,Yes
+F38,F3,The pilot circled the ridge that the fog was finally lifting from.,x-x thats condone and charm been to iso what society martial have,Was the fog lifting?,Yes
+F39,F3,The dentist called the office that the patient had canceled twice from.,x-x fulfill public and become need to neither new conclude worry john,Did the patient cancel once?,No
+F40,F3,The librarian lowered the shelf that the toddler had pulled the books from.,x-x redundant granite are legit been and testify new factor have alone your,Did the toddler pull books from a shelf?,Yes
+F41,F3,The mechanic phoned the garage that the truck had been towed to after the crash.,x-x hesitate recite and racism want of equal new than gland do world in chose,Was the truck towed after a crash?,Yes
+F42,F3,The gardener replaced the pot that the fern had been growing in all winter.,x-x coincide baseball and tho know to fide new want opinion get why highly,Had the fern been growing in a pot?,Yes
+F43,F3,The detective searched the alley that the suspect had slipped into after the robbery.,x-x converted frontier and tuned been to opposed new honesty good think are coupled,Did the suspect slip into a shop?,No
+F44,F3,The conductor rearranged the row that the violas had been seated in during the recording.,x-x disturbed perceptual have fox what and negate new know misery be school are democracy,Were the cellos rearranged?,No
+F45,F3,The tailor emptied the drawer that the buttons had been stored in since June.,x-x invade perjury we paired your and satisfy new know gospel do thing knew,Were the buttons stored in a jar?,No
+F46,F3,The ranger repaired the cabin that the campers had stayed in over the weekend.,x-x rented taxation and alike your to sharper new marine you make of imagine,Did the campers stay in a cabin?,Yes
+F47,F3,The professor contacted the agency that the grant had been submitted to in March.,x-x literally magnitude and broken them me saved new than diversity get good bring,Was the grant submitted in March?,Yes
+F48,F3,The baker wiped the shelf that the yeast had been sitting on all week.,x-x brush coral and legit want to borne how than library me new mean,Had the yeast been in the freezer?,No
+F49,F4,The old dog snapped lazily at the flies that hovered over the porch.,x-x david eat eclipse debunk get are derby been oppress know and irony,Did the dog snap at flies?,Yes
+F50,F4,The toddler grabbed eagerly at the balloons drifting above the stroller.,x-x naughty horizon payable get are honorary doctoral share and polygamy,Was the toddler grabbing at balloons?,Yes
+F51,F4,The goalie kicked furiously at the turf after the second goal.,x-x revise thirty deepening new are lent think and please ways,Did the goalie kick at the ball?,No
+F52,F4,The sparrow pecked busily at the crumbs beneath the picnic table.,x-x concede physic strang see and invoke upgrade to evolve truth,Were the crumbs under a bench?,No
+F53,F4,The cook chopped steadily at the onions while the broth simmered.,x-x cute exclude disclose do are sailor great and evade acquaint,Was the cook chopping onions?,Yes
+F54,F4,The climber clutched desperately at the rope as the ledge gave way.,x-x condone transact manufacture get are spam us and carve town may,Did the ledge give way?,Yes
+F55,F4,The kitten swiped playfully at the yarn dangling from the chair.,x-x thirst impair archetype get and bloc sporadic will have honor,Was the yarn dangling from a lamp?,No
+F56,F4,The boxer punched wildly at the air after the bell rang.,x-x salty dessert salute get have ago think and salt verb,Did the boxer punch at the air?,Yes
+F57,F4,The patient tugged weakly at the blanket during the long night.,x-x carried brill embody get are notable always have does money,Did the patient tug at a pillow?,No
+F58,F4,The farmer hacked angrily at the frozen ground before giving up.,x-x minded melody watered new are versus worked always source may,Was the ground frozen?,Yes
+F59,F4,The guard glared silently at the tourists from behind the gate.,x-x exist physic plastics are have traveled know myself and tied,Did the guard glare at the tourists?,Yes
+F60,F4,The puppy nibbled happily at the corner of the sofa cushion.,x-x minus entitle athlete get and paying new are doom fascism,Was the puppy nibbling at a shoe?,No
+F61,F5,The violin that the student borrowed from the school needed new strings.,x-x supper those and respect immunity know to during chance see anyways,Did the violin need new strings?,Yes
+F62,F5,The ladder that the painter leaned against the wall slid onto the lawn.,x-x insist want and readily untrue company to risk lore copy are pity,Did the ladder slide onto the lawn?,Yes
+F63,F5,The recipe that the chef scribbled on a napkin called for saffron.,x-x rubber want and woke embattled go get uproar public than fallacy,Did the recipe call for cinnamon?,No
+F64,F5,The reporter who the senator had avoided for months finally got an interview.,x-x grateful new and replace him rainbow why myself society day oh condition,Did the reporter get an interview?,Yes
+F65,F5,The bridge that the engineers inspected last fall will close for repairs.,x-x garden love and convinced influenza same blue your comes get approve,Was the bridge inspected last spring?,No
+F66,F5,The puppy that the family adopted from the shelter chewed every slipper.,x-x minus him and please musical good to forgive ascend thing amplify,Did the puppy chew the slippers?,Yes
+F67,F5,The mural that the students painted on the gym wall won a state award.,x-x cling know and although outcome get to tho mine sex of every lived,Was the mural painted on the library wall?,No
+F68,F5,The lawyer who the jury trusted most spoke for less than ten minutes.,x-x factor get and inch tourist life drunk see line make sir further,Did the lawyer speak for over an hour?,No
+F69,F5,The canoe that the campers dragged onto the beach had a cracked hull.,x-x cider with and sharper interim rare to ended old of honesty spam,Did the canoe have a cracked hull?,Yes
+F70,F5,The telescope that the club bought with the grant arrived without a lens.,x-x limestone good and knew anyway know have teach improve company of piss,Did the telescope arrive without a lens?,Yes
+F71,F5,The sweater that the grandmother knitted for the twins was far too large.,x-x wherein love and encouraging amplify see to swift lot job day known,Was the sweater too small?,No
+F72,F5,The cellist who the conductor praised at the gala had never studied abroad.,x-x adjourn old and balancing mansion own have alas new world highway bother,Had the cellist studied abroad?,No

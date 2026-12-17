@@ -1,0 +1,16 @@
+{
+  "model": "gpt2",
+  "model_commit": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "transformers": "4.57.1",
+  "torch": "2.9.0",
+  "min_bits": 18,
+  "min_delta": 8,
+  "source_sha256": {
+    "items_long.csv": "27d81d952af20ded46083dcbc7cd7d1b24b17ab3b07e8fc1e0884770122978ac",
+    "fillers.csv": "fab9d77397101c86c88ba11333f7bd735f58a7a45f32bcbc5ad306116fbbc580"
+  },
+  "candidate_count": 11653,
+  "smoke_test": false,
+  "method": "GPT-2 single-token candidates; wordfreq 3.1.1; /usr/share/dict/words",
+  "review_status": "UNREVIEWED: high LM surprisal does not guarantee ungrammaticality"
+}
